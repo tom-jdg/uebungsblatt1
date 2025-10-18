@@ -1,5 +1,5 @@
 package meinpackage;
 
-public class Main {
+public class tom {
 
 }
